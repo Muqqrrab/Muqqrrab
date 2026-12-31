@@ -9,3 +9,4 @@ PyTorch intent and gesture recognition project, connecting recognised human inte
 ## Languages
 English C1, Urdu, Punjabi, German A1-A2 learning.
 LinkedIn: https://www.linkedin.com/in/muqarabhassan/
+Currently learning Git and PyTorch in public, one finished project at a time.
